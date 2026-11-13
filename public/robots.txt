@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# استبدل yourdomain.com بنطاقك
+Sitemap: https://yourdomain.com/sitemap.xml
